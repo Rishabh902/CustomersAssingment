@@ -1,0 +1,107 @@
+order_id,customer_id,product,amount,order_date,status
+101,1,Laptop,55000,01-04-2024,done
+102,2,Mouse,200,01-04-2024,pending
+103,3,Keyboard,1500,04-03-2024,completed
+104,5,Monitor,12000,05-04-2024,canceled
+105,,Laptop,60000,08-04-2024,refunded
+106,,Mouse,700,10-04-2024,done
+107,98,Marker 93,640,01-04-2024,shipped
+108,73,Cabinet 40,23700,03-04-2024,cancelled
+109,95,Tablet 2,44200,05-04-2024,cancelled
+110,75,Marker 93,640,07-04-2024,cancelled
+111,72,Office Chair 36,21000,09-04-2024,shipped
+112,19,Lamp 14,6300,11-04-2024,done
+113,4,Desk 37,27300,13-04-2024,completed
+114,42,Bluetooth Speaker 10,10200,15-04-2024,done
+115,83,Lunch Box 73,1800,17-04-2024,shipped
+116,86,pendrive,1500,19-04-2024,cancelled
+117,99,Webcam 80,3400,21-04-2024,completed
+118,15,Office Chair 36,7000,23-04-2024,shipped
+119,85,Bookshelf 63,15600,25-04-2024,pending
+120,48,Power Bank 33,5100,27-04-2024,pending
+121,74,Tablet 27,22600,29-04-2024,done
+122,5,Stapler 44,550,01-05-2024,shipped
+123,91,Headphones 6,5000,03-05-2024,cancelled
+124,24,Headphones 6,2500,05-05-2024,pending
+125,80,Backpack 22,3800,07-05-2024,pending
+126,13,Pen Set 67,1500,09-05-2024,shipped
+127,45,Notebook 41,80,11-05-2024,shipped
+128,12,USB Cable 32,400,13-05-2024,shipped
+129,94,Water Bottle 96,1000,15-05-2024,completed
+130,15,Water Bottle 21,500,17-05-2024,done
+131,79,Laptop Bag 9,2000,19-05-2024,done
+132,88,pendrive,1500,21-05-2024,pending
+133,55,Monitor 53,24400,23-05-2024,completed
+134,94,Desk 37,9100,25-05-2024,done
+135,49,Mouse,700,27-05-2024,shipped
+136,80,Office Chair 11,6500,29-05-2024,done
+137,10,Office Chair 36,7000,31-05-2024,cancelled
+138,47,Monitor 78,12700,02-06-2024,done
+139,15,cover,200,04-06-2024,pending
+140,85,Bookshelf 38,11400,06-06-2024,pending
+141,77,Sunglasses 25,1600,08-06-2024,pending
+142,44,Diary 20,2400,10-06-2024,cancelled
+143,57,Watch 49,9900,12-06-2024,cancelled
+144,60,Lunch Box 98,1400,14-06-2024,cancelled
+145,89,Sunglasses 100,6300,16-06-2024,cancelled
+146,67,Pen Set 42,500,18-06-2024,done
+147,59,USB Cable 57,2700,20-06-2024,cancelled
+148,31,Cabinet 15,7400,22-06-2024,completed
+149,11,Backpack 22,1900,24-06-2024,pending
+150,54,Webcam 55,5800,26-06-2024,shipped
+151,84,Webcam 30,3400,28-06-2024,shipped
+152,51,Water Bottle 21,1500,30-06-2024,done
+153,99,Notebook 66,580,02-07-2024,completed
+154,72,Mouse,1400,04-07-2024,pending
+155,60,Water Bottle 46,3000,06-07-2024,done
+156,28,Power Bank 83,5100,08-07-2024,cancelled
+157,86,Webcam 55,5800,10-07-2024,completed
+158,17,Bookshelf 38,17100,12-07-2024,cancelled
+159,45,Pen Set 17,2250,14-07-2024,pending
+160,64,Sunglasses 25,3200,16-07-2024,done
+161,26,Tablet 27,45200,18-07-2024,completed
+162,46,Bluetooth Speaker 85,8700,20-07-2024,done
+163,80,Bookshelf 63,5200,22-07-2024,completed
+164,37,Printer 54,9300,24-07-2024,cancelled
+165,66,Laptop Bag 59,2000,26-07-2024,shipped
+166,86,Power Bank 83,5100,28-07-2024,pending
+167,93,Mouse,2100,30-07-2024,cancelled
+168,2,Water Bottle 96,2000,01-08-2024,completed
+169,90,Bluetooth Speaker 60,6800,03-08-2024,completed
+170,60,Sunglasses 25,4800,05-08-2024,pending
+171,11,Stapler 94,550,07-08-2024,shipped
+172,25,Cabinet 15,14800,09-08-2024,pending
+173,86,Lunch Box 73,1800,11-08-2024,pending
+174,61,Water Bottle 21,1500,13-08-2024,pending
+175,68,USB Cable 57,1800,15-08-2024,completed
+176,70,Laptop,55000,17-08-2024,done
+177,48,Lamp 89,2600,19-08-2024,pending
+178,19,Lunch Box 48,2800,21-08-2024,shipped
+179,57,Lamp 14,2100,23-08-2024,completed
+180,35,Headphones 56,7500,25-08-2024,shipped
+181,49,Tablet 77,45200,27-08-2024,completed
+182,3,Desk 37,27300,29-08-2024,pending
+183,41,Pen Set 17,1500,31-08-2024,done
+184,28,Cabinet 65,7400,02-09-2024,done
+185,74,Notebook 66,580,04-09-2024,done
+186,30,Desk 37,27300,06-09-2024,cancelled
+187,47,Stapler 19,3150,08-09-2024,cancelled
+188,102,Sunglasses 75,4800,10-09-2024,done
+189,74,Office Chair 11,13000,12-09-2024,done
+190,104,Smartphone 26,18500,14-09-2024,done
+191,23,Marker 68,820,16-09-2024,shipped
+192,89,pendrive,750,18-09-2024,cancelled
+193,89,Cabinet 65,14800,20-09-2024,shipped
+194,80,Cabinet 65,14800,22-09-2024,shipped
+195,92,Lunch Box 98,1400,24-09-2024,pending
+196,68,Lunch Box 73,900,26-09-2024,cancelled
+197,1,Office Chair 11,6500,28-09-2024,cancelled
+198,44,Desk 12,25800,30-09-2024,shipped
+199,39,Stapler 69,3150,02-10-2024,shipped
+200,102,Power Bank 83,1700,04-10-2024,pending
+201,5,Marker 93,320,06-10-2024,pending
+202,101,Cabinet 15,14800,08-10-2024,cancelled
+203,67,Smartphone 76,18500,10-10-2024,completed
+204,67,Notebook 91,160,12-10-2024,cancelled
+205,91,Mouse,700,14-10-2024,done
+206,9,Sunglasses 100,2100,16-10-2024,done

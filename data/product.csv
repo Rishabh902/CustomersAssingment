@@ -1,0 +1,107 @@
+product_id,product_name,category,unit_price
+1,Laptop,Electronics,55000
+2,Mouse,Accessories,700
+3,Keyboard,Accessories,1500
+4,Monitor,Electronics,12000
+5,pendrive,Electronics,750
+6,cover,Accessories,100
+7,Smartphone 1,Electronics,18000
+8,Tablet 2,Electronics,22100
+9,Monitor 3,Electronics,12200
+10,Printer 4,Electronics,9300
+11,Webcam 5,Electronics,2900
+12,Headphones 6,Accessories,2500
+13,USB Cable 7,Accessories,900
+14,Power Bank 8,Accessories,2200
+15,Laptop Bag 9,Accessories,2000
+16,Bluetooth Speaker 10,Accessories,3400
+17,Office Chair 11,Furniture,6500
+18,Desk 12,Furniture,8600
+19,Bookshelf 13,Furniture,5200
+20,Lamp 14,Furniture,2100
+21,Cabinet 15,Furniture,7400
+22,Notebook 16,Stationery,580
+23,Pen Set 17,Stationery,750
+24,Marker 18,Stationery,820
+25,Stapler 19,Stationery,1050
+26,Diary 20,Stationery,1200
+27,Water Bottle 21,Lifestyle,500
+28,Backpack 22,Lifestyle,1900
+29,Lunch Box 23,Lifestyle,900
+30,Watch 24,Lifestyle,2800
+31,Sunglasses 25,Lifestyle,1600
+32,Smartphone 26,Electronics,18500
+33,Tablet 27,Electronics,22600
+34,Monitor 28,Electronics,12700
+35,Printer 29,Electronics,9800
+36,Webcam 30,Electronics,3400
+37,Headphones 31,Accessories,2000
+38,USB Cable 32,Accessories,400
+39,Power Bank 33,Accessories,1700
+40,Laptop Bag 34,Accessories,1500
+41,Bluetooth Speaker 35,Accessories,2900
+42,Office Chair 36,Furniture,7000
+43,Desk 37,Furniture,9100
+44,Bookshelf 38,Furniture,5700
+45,Lamp 39,Furniture,2600
+46,Cabinet 40,Furniture,7900
+47,Notebook 41,Stationery,80
+48,Pen Set 42,Stationery,250
+49,Marker 43,Stationery,320
+50,Stapler 44,Stationery,550
+51,Diary 45,Stationery,700
+52,Water Bottle 46,Lifestyle,1000
+53,Backpack 47,Lifestyle,2400
+54,Lunch Box 48,Lifestyle,1400
+55,Watch 49,Lifestyle,3300
+56,Sunglasses 50,Lifestyle,2100
+57,Smartphone 51,Electronics,18000
+58,Tablet 52,Electronics,22100
+59,Monitor 53,Electronics,12200
+60,Printer 54,Electronics,9300
+61,Webcam 55,Electronics,2900
+62,Headphones 56,Accessories,2500
+63,USB Cable 57,Accessories,900
+64,Power Bank 58,Accessories,2200
+65,Laptop Bag 59,Accessories,2000
+66,Bluetooth Speaker 60,Accessories,3400
+67,Office Chair 61,Furniture,6500
+68,Desk 62,Furniture,8600
+69,Bookshelf 63,Furniture,5200
+70,Lamp 64,Furniture,2100
+71,Cabinet 65,Furniture,7400
+72,Notebook 66,Stationery,580
+73,Pen Set 67,Stationery,750
+74,Marker 68,Stationery,820
+75,Stapler 69,Stationery,1050
+76,Diary 70,Stationery,1200
+77,Water Bottle 71,Lifestyle,500
+78,Backpack 72,Lifestyle,1900
+79,Lunch Box 73,Lifestyle,900
+80,Watch 74,Lifestyle,2800
+81,Sunglasses 75,Lifestyle,1600
+82,Smartphone 76,Electronics,18500
+83,Tablet 77,Electronics,22600
+84,Monitor 78,Electronics,12700
+85,Printer 79,Electronics,9800
+86,Webcam 80,Electronics,3400
+87,Headphones 81,Accessories,2000
+88,USB Cable 82,Accessories,400
+89,Power Bank 83,Accessories,1700
+90,Laptop Bag 84,Accessories,1500
+91,Bluetooth Speaker 85,Accessories,2900
+92,Office Chair 86,Furniture,7000
+93,Desk 87,Furniture,9100
+94,Bookshelf 88,Furniture,5700
+95,Lamp 89,Furniture,2600
+96,Cabinet 90,Furniture,7900
+97,Notebook 91,Stationery,80
+98,Pen Set 92,Stationery,250
+99,Marker 93,Stationery,320
+100,Stapler 94,Stationery,550
+101,Diary 95,Stationery,700
+102,Water Bottle 96,Lifestyle,1000
+103,Backpack 97,Lifestyle,2400
+104,Lunch Box 98,Lifestyle,1400
+105,Watch 99,Lifestyle,3300
+106,Sunglasses 100,Lifestyle,2100
